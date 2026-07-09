@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universal Media Downloader</title>
+    <!-- Menggunakan font Poppins agar terlihat elegan -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="glass-container">
+        <h1>Media Downloader</h1>
+        <p>Unduh video dari YouTube, TikTok, Instagram, & Facebook dengan mudah.</p>
+
+        <div class="input-group">
+            <input type="text" id="urlInput" placeholder="Tempel link video di sini..." required>
+        </div>
+
+        <div class="options-group">
+            <select id="formatSelect">
+                <option value="mp4">MP4 (Video)</option>
+                <option value="mp3">MP3 (Audio)</option>
+            </select>
+            <button id="downloadBtn">Unduh Sekarang</button>
+        </div>
+
+        <div id="statusMessage" class="hidden"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
